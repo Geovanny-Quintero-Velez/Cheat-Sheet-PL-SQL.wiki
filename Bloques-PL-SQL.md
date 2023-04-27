@@ -6,7 +6,7 @@ El bloque PL/SQL tiene la siguiente estructura básica:
 
 # Estructura básica
 
-```
+```sql
 DECLARE
    -- Aquí se definen variables y tipos de datos.
 BEGIN
@@ -25,7 +25,7 @@ END;
 
 Un ejemplo de un bloque PL/SQL sería:
 
- ```
+ ```sql
 DECLARE
    total NUMBER;
 BEGIN
