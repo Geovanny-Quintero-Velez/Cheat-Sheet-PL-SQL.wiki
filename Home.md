@@ -1,1 +1,2 @@
-# Descripción
+# Descripción del trabajo
+En este proyecto se busca recopilar y resumir información sobre el lenguaje PL/SQL. Este material está orientado a usarse como herramienta de estudio para el aprendizaje y manejo de el lenguaje PL/SQL como herramienta.
