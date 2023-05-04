@@ -1,3 +1,4 @@
+# Declaración de variables y constantes
 En PL/SQL, puedes declarar variables y constantes usando la cláusula DECLARE. Aquí hay un ejemplo de cómo declarar una variable y una constante:
 ```sql
 DECLARE
@@ -11,6 +12,7 @@ Como se puede observar, la variable se declara especificando primero el nombre, 
 
 *Detalle importante:* Es importante tener en cuenta que las variables y constantes declaradas en la cláusula DECLARE sólo están disponibles dentro del bloque PL/SQL donde se declaran. Si necesitas utilizar una variable o constante en otro bloque, deberás declararla nuevamente en ese bloque o pasarla como un parámetro.
 
+## Valor nulo:
 En PL/SQL se les puede no asignar ningún valor inicial a las variables, esto se hace especificando el valor como NULL o por otro lado no escribiendo que valor contiene la variable. He aquí un ejemplo:
 
 ```sql
@@ -22,6 +24,7 @@ BEGIN
 END;
 ```
 
+# Tipos de variable:
 Hay múltiples tipos de datos para declarar las variables. Los tipos de datos más comunes son:
 * VARCHAR2: cadena de caracteres de longitud variable.
 * NUMBER: número de punto flotante o entero.
