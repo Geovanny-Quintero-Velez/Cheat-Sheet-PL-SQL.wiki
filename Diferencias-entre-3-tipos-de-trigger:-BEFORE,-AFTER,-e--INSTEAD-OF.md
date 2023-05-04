@@ -1,0 +1,7 @@
+1. Trigger BEFORE: Este tipo de trigger se ejecuta antes de que se realice la acción DML en la tabla o vista. Por ejemplo, un trigger BEFORE INSERT se ejecutará antes de que se inserte una nueva fila en la tabla o vista. Los triggers BEFORE pueden ser utilizados para realizar validaciones o modificaciones en los datos antes de que se realice la acción DML. Si se produce un error durante la ejecución del trigger BEFORE, la acción DML no se llevará a cabo.
+
+2. Trigger AFTER: Este tipo de trigger se ejecuta después de que se ha completado la acción DML en la tabla o vista. Por ejemplo, un trigger AFTER UPDATE se ejecutará después de que se haya actualizado una fila en la tabla o vista. Los triggers AFTER pueden ser utilizados para realizar tareas que dependen del resultado de la acción DML, como enviar un correo electrónico de confirmación después de una actualización.
+
+3. Trigger INSTEAD OF: Este tipo de trigger se ejecuta en lugar de la acción DML en la tabla o vista. Por ejemplo, un trigger INSTEAD OF DELETE se ejecutará en lugar de la operación DELETE en la tabla o vista. Los triggers INSTEAD OF pueden ser utilizados para cambiar la forma en que se realiza la acción DML o para realizar múltiples acciones DML en una sola operación.
+
+En resumen, los triggers BEFORE se utilizan para realizar validaciones o modificaciones antes de la acción DML, los triggers AFTER se utilizan para realizar tareas después de la acción DML, y los triggers INSTEAD OF se utilizan para reemplazar la acción DML en la tabla o vista.
